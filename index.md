@@ -1,10 +1,9 @@
 ---
 layout: default
 ---
-## hello world!
+## Hello!
 My name is Entraptadoeztech!
-![img](imgs/IMG_0318.jpeg)
-##### here is my pfp btw 
-<br>
-
+### Things about me
+- clarinetist
+- I draw
 [Check out my projects](projects/main.md)
