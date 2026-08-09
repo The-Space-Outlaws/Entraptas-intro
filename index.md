@@ -3,6 +3,7 @@ layout: default
 ---
 ## Entrapta’s introduction!
 My name is Entraptadoeztech!
+![gif](https://raw.githubusercontent.com/The-Space-Outlaws/entraptadoeztech.github.io/refs/heads/main/imgs/IMG_0993.gif)
 ### Things about me
 - Clarinetist
 - I draw
