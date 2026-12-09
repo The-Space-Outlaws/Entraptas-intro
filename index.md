@@ -11,3 +11,5 @@ My name is Entraptadoeztech!
 - I am the founder of The Space Outlaws group/org!
 - my fav character in Bee and Puppycat is…
 ![toast](https://raw.githubusercontent.com/The-Space-Outlaws/entraptadoeztech.github.io/refs/heads/main/imgs/IMG_0998.gif)
+
+[Go Here](extra.md)
